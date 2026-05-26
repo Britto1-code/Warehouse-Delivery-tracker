@@ -1,0 +1,16 @@
+# Goal definition (what the client sends to request action)
+string target_bay
+int32 cargo_id
+float32 travel_speed
+---
+# Result definition (what the server returns at the very end)
+bool success
+float32 time_elapsed
+float32 final_battery
+---
+# Feedback definition (what the server streams during movement)
+string current_status
+float32 progress_percentage
+float32 distance_remaining
+float32 current_battery
+
